@@ -1,0 +1,27 @@
+{
+  "$schema": "https://w3id.org/modavis/vao/0.6.0/schema/carrier.json",
+  "carrierMode": "preservation-closure",
+  "completeGroupIds": [
+    "urn:vao:fixture:koto:group:complete"
+  ],
+  "embeddedRealizations": [
+    {
+      "path": "payload/data/koto-parameters.json",
+      "realizationId": "urn:vao:fixture:koto:realization:parameters"
+    },
+    {
+      "path": "payload/data/body-model-inputs.json",
+      "realizationId": "urn:vao:fixture:koto:realization:body-model-inputs"
+    },
+    {
+      "path": "payload/data/body-resonances.csv",
+      "realizationId": "urn:vao:fixture:koto:realization:body-resonances"
+    }
+  ],
+  "formatVersion": "0.6.0",
+  "id": "urn:vao:fixture:koto:carrier:preservation",
+  "manifestByteSize": 91090,
+  "manifestSHA256": "fa1d12795c2cb8238f4505c2d04da7f3709ff6bf2ef0e982a6a6a0ff29eca8b1",
+  "releaseId": "urn:vao:fixture:koto:release:1",
+  "type": "VAOCarrier"
+}

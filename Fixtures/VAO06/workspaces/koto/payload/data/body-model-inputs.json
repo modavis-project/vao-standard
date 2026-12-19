@@ -1,0 +1,295 @@
+{
+  "title": "Simulated koto: inputs of the body computation",
+  "note": "status terms and sources are defined in koto-parameters.json",
+  "mesh": {
+    "nev": 430,
+    "nair": 420,
+    "hx": 0.03,
+    "ny": 8,
+    "ncav": 2,
+    "nsh": 2
+  },
+  "maximumFrequencyHz": 5000,
+  "inputs": [
+    {
+      "name": "length",
+      "label": "Length of the body",
+      "value": 1.82,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "kita-seo-2026"
+    },
+    {
+      "name": "width",
+      "label": "Largest width of the body",
+      "value": 0.25,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Rounded; the drawing gives 0.230 m to 0.254 m. The width varies along the body."
+    },
+    {
+      "name": "height",
+      "label": "Height at the middle",
+      "value": 0.085,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Read by us from a published cross-section; about 5 % uncertain."
+    },
+    {
+      "name": "height_end",
+      "label": "Height at the ends",
+      "value": 0.062,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed"
+    },
+    {
+      "name": "side_h",
+      "label": "Height of the side walls at the middle",
+      "value": 0.045,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Read by us from a published cross-section; about 5 % uncertain."
+    },
+    {
+      "name": "side",
+      "label": "Thickness of the side walls",
+      "value": 0.015,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Read by us from a published cross-section; about 5 % uncertain."
+    },
+    {
+      "name": "back",
+      "label": "Thickness of the back",
+      "value": 0.01,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Read by us from a published cross-section; about 5 % uncertain."
+    },
+    {
+      "name": "crown",
+      "label": "Thickness of the shell at the crown",
+      "value": 0.032,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Between the two published sections, 27 mm and 35 mm."
+    },
+    {
+      "name": "shoulder",
+      "label": "Thickness at the shoulders divided by thickness at the crown",
+      "value": 0.78,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "coaldrake-2019",
+      "note": "Read by us from a published cross-section; about 5 % uncertain."
+    },
+    {
+      "name": "bow",
+      "label": "Rise of the middle above the ends",
+      "value": 0.025,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "The drawing gives up to 28 mm."
+    },
+    {
+      "name": "braces",
+      "label": "Positions of the braces along the body",
+      "value": [
+        0.167,
+        0.515,
+        0.863,
+        1.211,
+        1.559
+      ],
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster"
+    },
+    {
+      "name": "brace_t",
+      "label": "Thickness of the braces",
+      "value": 0.03,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster"
+    },
+    {
+      "name": "brace_open",
+      "label": "Open part of the width at each brace",
+      "value": 0.5,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "assumed",
+      "note": "One of four values set by hand to bring the two lowest resonances near the published 85 Hz and 100 Hz."
+    },
+    {
+      "name": "end",
+      "label": "Length of the solid wood at each end",
+      "value": 0.035,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "The drawing gives 42 mm and 12 mm at the two ends; rounded up from their average."
+    },
+    {
+      "name": "holes",
+      "label": "Start and end of the two soundholes along the body",
+      "value": [
+        [
+          0.06,
+          0.16
+        ],
+        [
+          1.66,
+          1.76
+        ]
+      ],
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed",
+      "note": "One of four values set by hand to bring the two lowest resonances near the published 85 Hz and 100 Hz."
+    },
+    {
+      "name": "hole_w",
+      "label": "Width of the soundholes",
+      "value": 0.09,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Estimated from the scale of the drawing."
+    },
+    {
+      "name": "hole_delta",
+      "label": "Length of the air that moves outside each soundhole",
+      "value": 0.037,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed",
+      "note": "One of four values set by hand to bring the two lowest resonances near the published 85 Hz and 100 Hz."
+    },
+    {
+      "name": "end_share",
+      "label": "Share of the weight of the fittings that sits at the ends",
+      "value": 0.2,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "assumed",
+      "note": "One of four values set by hand to bring the two lowest resonances near the published 85 Hz and 100 Hz."
+    },
+    {
+      "name": "rho",
+      "label": "Density of the paulownia",
+      "value": 260.0,
+      "unit": "http://qudt.org/vocab/unit/KiloGM-PER-M3",
+      "status": "published",
+      "source": "yoshikawa-2008"
+    },
+    {
+      "name": "mass",
+      "label": "Mass of the koto",
+      "value": 6.6,
+      "unit": "http://qudt.org/vocab/unit/KiloGM",
+      "status": "published",
+      "source": "kita-seo-2026"
+    },
+    {
+      "name": "EL",
+      "label": "Young's modulus along the grain",
+      "value": 7300000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "yoshikawa-2008"
+    },
+    {
+      "name": "ER",
+      "label": "Young's modulus across the grain, radial",
+      "value": 437000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "ET",
+      "label": "Young's modulus across the grain, tangential",
+      "value": 189000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "GLR",
+      "label": "Shear modulus, longitudinal-radial",
+      "value": 819000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "GLT",
+      "label": "Shear modulus, longitudinal-tangential",
+      "value": 649000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "GRT",
+      "label": "Shear modulus, radial-tangential",
+      "value": 68000000.0,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "nLR",
+      "label": "Poisson's ratio, longitudinal-radial",
+      "value": 0.34,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "nLT",
+      "label": "Poisson's ratio, longitudinal-tangential",
+      "value": 0.52,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "nRT",
+      "label": "Poisson's ratio, radial-tangential",
+      "value": 0.56,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "ando-poster",
+      "note": "Marked provisional by its author."
+    },
+    {
+      "name": "tL",
+      "label": "Loss tangent along the grain",
+      "value": 0.0072,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "minato-2005"
+    },
+    {
+      "name": "tT",
+      "label": "Loss tangent across the grain and in shear",
+      "value": 0.02,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "assumed",
+      "note": "Borrowed from other woods."
+    }
+  ]
+}

@@ -4,6 +4,8 @@ Fixture files in this repository are CC BY 4.0 unless a nested notice says other
 
 `MMIC/1.0.0` supplies the VAO 0.6.0 mechanical-music fixture set: 16 original synthetic examples, each with complete and bootstrap carriers, JSON/RDF/JSON-LD projections and deterministic source assets. These MMIC data are CC0-1.0; embedded reference code and dependency locks retain Apache-2.0. The [MMIC fixture guide](MMIC/README.md) describes coverage and limitations.
 
+`VAO06/workspaces/koto` is a VAO 0.6.0 core example of a plucked string instrument with movable bridges: 13 strings, 13 bridges and a body coupled in both directions, two tunings, one pressed string, two deterministic traces and computed body resonances. It describes a computer model, not an existing koto; its data files label every input as published, computed, fitted or assumed.
+
 `VAO05` retains the 0.5 regression fixtures, including identified-carrier descriptor/release contracts. `VAO04` retains the finalized 0.4 regression set. Their versioned bytes remain unchanged.
 
 - `VAO04/descriptors/kinoorgel-multimodal-scientific.example.json`: complex valid 0.4.0 manifest covering scientific, multimodal, physical, playable, and runtime semantics.

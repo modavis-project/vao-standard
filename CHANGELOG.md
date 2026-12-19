@@ -2,6 +2,10 @@
 
 All notable public changes will be recorded here. The project follows semantic versioning for the specification bundle as described in [VERSIONING.md](Docs/VERSIONING.md).
 
+## [Unreleased]
+
+- Added a VAO 0.6.0 core fixture for a string instrument with movable bridges (simulated 13-string koto), with validation, runtime-trace, linked-data and deterministic-packing tests. No schema or conformance change.
+
 ## [0.6.0] - 2026-10-10
 
 - Added the independently versioned MMIC 1.0.0 profile and VAO-owned mechanical-music vocabulary, with documentation, decoding, comparison and generation contracts.

@@ -1,0 +1,2620 @@
+{
+  "$schema": "https://w3id.org/modavis/vao/0.6.0/schema/manifest.json",
+  "@context": [
+    "https://w3id.org/modavis/vao/0.6.0/context.jsonld"
+  ],
+  "assetGroups": [
+    {
+      "availability": "offline-required",
+      "cachePolicy": {
+        "evictable": false,
+        "priority": 100
+      },
+      "dependsOnGroupIds": [],
+      "id": "urn:vao:fixture:koto:group:complete",
+      "labels": {
+        "en": "Complete example"
+      },
+      "materializesProfileIds": [],
+      "qualityTier": "bootstrap",
+      "realizationIds": [
+        "urn:vao:fixture:koto:realization:parameters",
+        "urn:vao:fixture:koto:realization:body-model-inputs",
+        "urn:vao:fixture:koto:realization:body-resonances"
+      ],
+      "requiredCapabilities": [],
+      "selectionPolicy": "independent",
+      "selectionSetId": "complete",
+      "totalByteSize": 43602,
+      "type": "AssetGroup"
+    }
+  ],
+  "conformsTo": [
+    "https://w3id.org/modavis/vao/profile/core/0.6.0",
+    "https://w3id.org/modavis/vao/profile/dynamic-delivery/0.6.0",
+    "https://w3id.org/modavis/vao/profile/scientific/0.6.0",
+    "https://w3id.org/modavis/vao/profile/physical-instrument/0.6.0",
+    "https://w3id.org/modavis/vao/profile/playable/0.6.0",
+    "https://w3id.org/modavis/vao/profile/deterministic-runtime/0.6.0"
+  ],
+  "createdAt": "2026-12-19T16:53:32Z",
+  "description": {
+    "en": "A plucked string instrument with movable bridges: 13 strings, 13 bridges and a hollow body, coupled in both directions, with two tunings and one pressed string. It describes a computer model, not an existing instrument. The payload labels every parameter as published, computed, fitted or assumed. Not represented: plectra, fixed end bridges, sound recordings, a 3D shape, and strings pressed other than string 7."
+  },
+  "discovery": {
+    "contributorAgentIds": [],
+    "creatorAgentIds": [
+      "urn:vao:fixture:koto:agent:koto-project"
+    ],
+    "fundingReferences": [],
+    "relatedIdentifiers": [
+      {
+        "identifier": "https://www.comsol.com/paper/download/159347/coaldrake_poster.pdf",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.jstage.jst.go.jp/article/jte/57/3/57_3_69/_article/-char/ja",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.pub.dega-akustik.de/ICA2019/data/articles/001444.pdf",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.jstage.jst.go.jp/article/ast/47/5/47_e26.32/_article",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.asahi-net.or.jp/~HB9T-KTD/music/Japan/Instrument/koto_score.html",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.jstage.jst.go.jp/article/jsms/54/4/54_4_361/_article/-char/ja",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.jstage.jst.go.jp/article/silk/20/0/20_47/_article/-char/ja",
+        "identifierType": "URL",
+        "relationType": "References"
+      },
+      {
+        "identifier": "https://www.jstage.jst.go.jp/article/ast/29/1/29_1_41/_article",
+        "identifierType": "URL",
+        "relationType": "References"
+      }
+    ],
+    "resourceType": "Dataset",
+    "subjects": [
+      {
+        "subject": "koto"
+      },
+      {
+        "subject": "plucked string instrument"
+      },
+      {
+        "subject": "movable bridge"
+      },
+      {
+        "subject": "physical modelling"
+      }
+    ]
+  },
+  "distributions": [],
+  "entities": [
+    {
+      "classifications": [
+        {
+          "code": "312.22",
+          "label": {
+            "en": "Heterochord half-tube zithers"
+          },
+          "scheme": "https://vocabs.acdh.oeaw.ac.at/hsinstruments"
+        }
+      ],
+      "id": "urn:vao:fixture:koto:instrument",
+      "kind": "instrument",
+      "labels": {
+        "en": "Simulated 13-string koto",
+        "ja": "箏"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#MusicalInstrument"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:body",
+      "kind": "component",
+      "labels": {
+        "en": "Hollow paulownia body",
+        "ja": "甲"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:interaction",
+      "kind": "interaction",
+      "labels": {
+        "en": "Retune by moving bridges; press a string"
+      },
+      "properties": {
+        "https://w3id.org/modavis/vao/ontology#controlDomain": "bridge positions of 13 strings; left-hand press on string 7",
+        "https://w3id.org/modavis/vao/ontology#controlProtocol": "manual",
+        "https://w3id.org/modavis/vao/ontology#interactionType": "https://w3id.org/modavis/vao/vocab/interaction/stateful-control",
+        "https://w3id.org/modavis/vao/ontology#timingPolicy": "event-triggered"
+      },
+      "types": [
+        "https://w3id.org/modavis/vao/ontology#Interaction"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:1",
+      "kind": "component",
+      "labels": {
+        "en": "String 1",
+        "ja": "一"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:2",
+      "kind": "component",
+      "labels": {
+        "en": "String 2",
+        "ja": "二"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:3",
+      "kind": "component",
+      "labels": {
+        "en": "String 3",
+        "ja": "三"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:4",
+      "kind": "component",
+      "labels": {
+        "en": "String 4",
+        "ja": "四"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:5",
+      "kind": "component",
+      "labels": {
+        "en": "String 5",
+        "ja": "五"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:6",
+      "kind": "component",
+      "labels": {
+        "en": "String 6",
+        "ja": "六"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:7",
+      "kind": "component",
+      "labels": {
+        "en": "String 7",
+        "ja": "七"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:8",
+      "kind": "component",
+      "labels": {
+        "en": "String 8",
+        "ja": "八"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:9",
+      "kind": "component",
+      "labels": {
+        "en": "String 9",
+        "ja": "九"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:10",
+      "kind": "component",
+      "labels": {
+        "en": "String 10",
+        "ja": "十"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:11",
+      "kind": "component",
+      "labels": {
+        "en": "String 11",
+        "ja": "斗"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:12",
+      "kind": "component",
+      "labels": {
+        "en": "String 12",
+        "ja": "為"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:string:13",
+      "kind": "component",
+      "labels": {
+        "en": "String 13",
+        "ja": "巾"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:1",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 1",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:2",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 2",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:3",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 3",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:4",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 4",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:5",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 5",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:6",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 6",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:7",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 7",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:8",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 8",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:9",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 9",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:10",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 10",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:11",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 11",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:12",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 12",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    },
+    {
+      "id": "urn:vao:fixture:koto:bridge:13",
+      "kind": "component",
+      "labels": {
+        "en": "Movable bridge (ji) of string 13",
+        "ja": "柱"
+      },
+      "properties": {},
+      "types": [
+        "https://w3id.org/modavis/ontology/instrument#InstrumentComponent"
+      ]
+    }
+  ],
+  "focusEntityIds": [
+    "urn:vao:fixture:koto:instrument"
+  ],
+  "formatVersion": "0.6.0",
+  "id": "urn:vao:fixture:koto:object",
+  "integrity": {
+    "algorithm": "sha256",
+    "carrierDescriptor": "META-INF/vao-carrier.json",
+    "manifestDigestLocation": "external-release-and-carrier-descriptors"
+  },
+  "interactionModel": {
+    "controls": [
+      {
+        "controlBehavior": "gate",
+        "entityId": "urn:vao:fixture:koto:string:7",
+        "id": "urn:vao:fixture:koto:control:left-hand:7",
+        "labels": {
+          "en": "Left hand on string 7, beyond the bridge"
+        },
+        "source": "authored",
+        "status": "asserted",
+        "valueType": "event"
+      }
+    ],
+    "eventTypes": [
+      {
+        "eventKind": "trigger",
+        "id": "urn:vao:fixture:koto:event:set-hirajoshi",
+        "labels": {
+          "en": "Move all bridges to Hirajōshi"
+        },
+        "source": "authored",
+        "status": "asserted",
+        "valueDomain": "none"
+      },
+      {
+        "eventKind": "trigger",
+        "id": "urn:vao:fixture:koto:event:set-kumoijoshi",
+        "labels": {
+          "en": "Move all bridges to Kumoijōshi"
+        },
+        "source": "authored",
+        "status": "asserted",
+        "valueDomain": "none"
+      },
+      {
+        "eventKind": "control-on",
+        "id": "urn:vao:fixture:koto:event:press",
+        "labels": {
+          "en": "Press the string by a whole tone"
+        },
+        "source": "authored",
+        "status": "asserted",
+        "valueDomain": "none"
+      },
+      {
+        "eventKind": "control-off",
+        "id": "urn:vao:fixture:koto:event:release",
+        "labels": {
+          "en": "Release the string"
+        },
+        "source": "authored",
+        "status": "asserted",
+        "valueDomain": "none"
+      }
+    ],
+    "executionSemantics": {
+      "actionExecution": "execution-group-then-array-order",
+      "lateEventPolicy": "reject",
+      "maximumMicrosteps": 10000,
+      "maximumVoices": 1024,
+      "reentrancyPolicy": "queue",
+      "runToCompletion": true,
+      "simultaneousEventOrder": "priority-then-event-id",
+      "timeResolution": {
+        "unit": "http://qudt.org/vocab/unit/MilliSEC",
+        "value": 1
+      },
+      "timestampOrder": "ascending",
+      "transitionEvaluation": "snapshot",
+      "voiceAllocation": "lowest-free-then-oldest"
+    },
+    "processModels": [],
+    "protocolBindings": [],
+    "randomSources": [],
+    "renderBindings": [],
+    "routingRules": [],
+    "stateVariables": [
+      {
+        "defaultValue": 0.6371,
+        "id": "urn:vao:fixture:koto:state:speaking-length:1",
+        "labels": {
+          "en": "Speaking length of string 1, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:1",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.9545,
+        "id": "urn:vao:fixture:koto:state:speaking-length:2",
+        "labels": {
+          "en": "Speaking length of string 2, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:2",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.8504,
+        "id": "urn:vao:fixture:koto:state:speaking-length:3",
+        "labels": {
+          "en": "Speaking length of string 3, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:3",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.8027,
+        "id": "urn:vao:fixture:koto:state:speaking-length:4",
+        "labels": {
+          "en": "Speaking length of string 4, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:4",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.6371,
+        "id": "urn:vao:fixture:koto:state:speaking-length:5",
+        "labels": {
+          "en": "Speaking length of string 5, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:5",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.6013,
+        "id": "urn:vao:fixture:koto:state:speaking-length:6",
+        "labels": {
+          "en": "Speaking length of string 6, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:6",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.4773,
+        "id": "urn:vao:fixture:koto:state:speaking-length:7",
+        "labels": {
+          "en": "Speaking length of string 7, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:7",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.4252,
+        "id": "urn:vao:fixture:koto:state:speaking-length:8",
+        "labels": {
+          "en": "Speaking length of string 8, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:8",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.4013,
+        "id": "urn:vao:fixture:koto:state:speaking-length:9",
+        "labels": {
+          "en": "Speaking length of string 9, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:9",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.3185,
+        "id": "urn:vao:fixture:koto:state:speaking-length:10",
+        "labels": {
+          "en": "Speaking length of string 10, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:10",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.3007,
+        "id": "urn:vao:fixture:koto:state:speaking-length:11",
+        "labels": {
+          "en": "Speaking length of string 11, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:11",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.2386,
+        "id": "urn:vao:fixture:koto:state:speaking-length:12",
+        "labels": {
+          "en": "Speaking length of string 12, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:12",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0.2126,
+        "id": "urn:vao:fixture:koto:state:speaking-length:13",
+        "labels": {
+          "en": "Speaking length of string 13, in metres"
+        },
+        "maximumValue": 1.32,
+        "minimumValue": 0.15,
+        "notes": "Moving the bridge changes this length. The unit can only be stated in text.",
+        "persistence": "latched",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:bridge:13",
+        "valueType": "number"
+      },
+      {
+        "defaultValue": 0,
+        "id": "urn:vao:fixture:koto:state:left-hand-press:7",
+        "labels": {
+          "en": "Pitch raised by pressing string 7 beyond its bridge, in semitones",
+          "ja": "押し手"
+        },
+        "maximumValue": 3,
+        "minimumValue": 0,
+        "notes": "Shown for string 7 only; the other strings work in the same way. The unit can only be stated in text.",
+        "persistence": "until-release",
+        "source": "authored",
+        "status": "asserted",
+        "subjectEntityId": "urn:vao:fixture:koto:string:7",
+        "valueType": "number"
+      }
+    ],
+    "timingConstraints": [],
+    "transferFunctions": [],
+    "transitions": [
+      {
+        "actions": [
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:1",
+            "value": 0.6371
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:2",
+            "value": 0.9545
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:3",
+            "value": 0.8504
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:4",
+            "value": 0.8027
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:5",
+            "value": 0.6371
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:6",
+            "value": 0.6013
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:7",
+            "value": 0.4773
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:8",
+            "value": 0.4252
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:9",
+            "value": 0.4013
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:10",
+            "value": 0.3185
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:11",
+            "value": 0.3007
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:12",
+            "value": 0.2386
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:13",
+            "value": 0.2126
+          }
+        ],
+        "atomic": true,
+        "conflictPolicy": "reject",
+        "eventTypeId": "urn:vao:fixture:koto:event:set-hirajoshi",
+        "id": "urn:vao:fixture:koto:transition:set-hirajoshi",
+        "source": "authored",
+        "status": "asserted"
+      },
+      {
+        "actions": [
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:1",
+            "value": 0.6371
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:2",
+            "value": 0.9545
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:3",
+            "value": 0.901
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:4",
+            "value": 0.7151
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:5",
+            "value": 0.6371
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:6",
+            "value": 0.6013
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:7",
+            "value": 0.4773
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:8",
+            "value": 0.4505
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:9",
+            "value": 0.3575
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:10",
+            "value": 0.3185
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:11",
+            "value": 0.3007
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:12",
+            "value": 0.2386
+          },
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:speaking-length:13",
+            "value": 0.2126
+          }
+        ],
+        "atomic": true,
+        "conflictPolicy": "reject",
+        "eventTypeId": "urn:vao:fixture:koto:event:set-kumoijoshi",
+        "id": "urn:vao:fixture:koto:transition:set-kumoijoshi",
+        "source": "authored",
+        "status": "asserted"
+      },
+      {
+        "actions": [
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:left-hand-press:7",
+            "value": 2
+          }
+        ],
+        "atomic": true,
+        "conflictPolicy": "reject",
+        "controlId": "urn:vao:fixture:koto:control:left-hand:7",
+        "eventTypeId": "urn:vao:fixture:koto:event:press",
+        "id": "urn:vao:fixture:koto:transition:press",
+        "source": "authored",
+        "status": "asserted"
+      },
+      {
+        "actions": [
+          {
+            "operation": "set-state",
+            "targetId": "urn:vao:fixture:koto:state:left-hand-press:7",
+            "value": 0
+          }
+        ],
+        "atomic": true,
+        "conflictPolicy": "reject",
+        "controlId": "urn:vao:fixture:koto:control:left-hand:7",
+        "eventTypeId": "urn:vao:fixture:koto:event:release",
+        "id": "urn:vao:fixture:koto:transition:release",
+        "source": "authored",
+        "status": "asserted"
+      }
+    ]
+  },
+  "logicalAssets": [
+    {
+      "aboutEntityIds": [
+        "urn:vao:fixture:koto:instrument"
+      ],
+      "id": "urn:vao:fixture:koto:asset:parameters",
+      "labels": {
+        "en": "Parameters of the strings, bridges and tunings"
+      },
+      "properties": {},
+      "realizationIds": [
+        "urn:vao:fixture:koto:realization:parameters"
+      ],
+      "roles": [
+        "https://w3id.org/modavis/vao/vocab/asset-role/source-evidence"
+      ],
+      "type": "LogicalAsset"
+    },
+    {
+      "aboutEntityIds": [
+        "urn:vao:fixture:koto:body"
+      ],
+      "id": "urn:vao:fixture:koto:asset:body-model-inputs",
+      "labels": {
+        "en": "Inputs of the body computation"
+      },
+      "properties": {},
+      "realizationIds": [
+        "urn:vao:fixture:koto:realization:body-model-inputs"
+      ],
+      "roles": [
+        "https://w3id.org/modavis/vao/vocab/asset-role/source-evidence"
+      ],
+      "type": "LogicalAsset"
+    },
+    {
+      "aboutEntityIds": [
+        "urn:vao:fixture:koto:body"
+      ],
+      "id": "urn:vao:fixture:koto:asset:body-resonances",
+      "labels": {
+        "en": "Computed resonances of the body: frequency, loss in the wood, loss by radiation, share of energy in the air"
+      },
+      "properties": {},
+      "realizationIds": [
+        "urn:vao:fixture:koto:realization:body-resonances"
+      ],
+      "roles": [
+        "https://w3id.org/modavis/vao/vocab/asset-role/analysis-result"
+      ],
+      "type": "LogicalAsset"
+    }
+  ],
+  "materializableProfiles": [],
+  "modavisBinding": {
+    "mappingIRI": "https://w3id.org/modavis/vao/0.6.0/modavis-mapping",
+    "mappingVersion": "0.6.0",
+    "ontologyIRI": "https://w3id.org/modavis/ontology",
+    "ontologyStatus": "released",
+    "ontologyVersion": "0.1.0",
+    "ontologyVersionIRI": "https://w3id.org/modavis/ontology/0.1.0"
+  },
+  "modifiedAt": "2026-12-19T16:53:32Z",
+  "multimodal": {
+    "annotations": [],
+    "synchronizationMappings": [],
+    "timebases": [],
+    "tracks": []
+  },
+  "physicalSystem": {
+    "actuators": [],
+    "components": [
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/resonator-body",
+        "entityId": "urn:vao:fixture:koto:body",
+        "id": "urn:vao:fixture:koto:physical:body",
+        "portIds": [
+          "urn:vao:fixture:koto:port:body:under-bridge-1",
+          "urn:vao:fixture:koto:port:body:under-bridge-2",
+          "urn:vao:fixture:koto:port:body:under-bridge-3",
+          "urn:vao:fixture:koto:port:body:under-bridge-4",
+          "urn:vao:fixture:koto:port:body:under-bridge-5",
+          "urn:vao:fixture:koto:port:body:under-bridge-6",
+          "urn:vao:fixture:koto:port:body:under-bridge-7",
+          "urn:vao:fixture:koto:port:body:under-bridge-8",
+          "urn:vao:fixture:koto:port:body:under-bridge-9",
+          "urn:vao:fixture:koto:port:body:under-bridge-10",
+          "urn:vao:fixture:koto:port:body:under-bridge-11",
+          "urn:vao:fixture:koto:port:body:under-bridge-12",
+          "urn:vao:fixture:koto:port:body:under-bridge-13"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:1",
+        "id": "urn:vao:fixture:koto:physical:string:1",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:1:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:1",
+        "id": "urn:vao:fixture:koto:physical:bridge:1",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:1:string-groove",
+          "urn:vao:fixture:koto:port:bridge:1:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:2",
+        "id": "urn:vao:fixture:koto:physical:string:2",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:2:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:2",
+        "id": "urn:vao:fixture:koto:physical:bridge:2",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:2:string-groove",
+          "urn:vao:fixture:koto:port:bridge:2:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:3",
+        "id": "urn:vao:fixture:koto:physical:string:3",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:3:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:3",
+        "id": "urn:vao:fixture:koto:physical:bridge:3",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:3:string-groove",
+          "urn:vao:fixture:koto:port:bridge:3:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:4",
+        "id": "urn:vao:fixture:koto:physical:string:4",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:4:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:4",
+        "id": "urn:vao:fixture:koto:physical:bridge:4",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:4:string-groove",
+          "urn:vao:fixture:koto:port:bridge:4:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:5",
+        "id": "urn:vao:fixture:koto:physical:string:5",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:5:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:5",
+        "id": "urn:vao:fixture:koto:physical:bridge:5",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:5:string-groove",
+          "urn:vao:fixture:koto:port:bridge:5:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:6",
+        "id": "urn:vao:fixture:koto:physical:string:6",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:6:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:6",
+        "id": "urn:vao:fixture:koto:physical:bridge:6",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:6:string-groove",
+          "urn:vao:fixture:koto:port:bridge:6:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:7",
+        "id": "urn:vao:fixture:koto:physical:string:7",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:7:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:7",
+        "id": "urn:vao:fixture:koto:physical:bridge:7",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:7:string-groove",
+          "urn:vao:fixture:koto:port:bridge:7:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:8",
+        "id": "urn:vao:fixture:koto:physical:string:8",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:8:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:8",
+        "id": "urn:vao:fixture:koto:physical:bridge:8",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:8:string-groove",
+          "urn:vao:fixture:koto:port:bridge:8:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:9",
+        "id": "urn:vao:fixture:koto:physical:string:9",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:9:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:9",
+        "id": "urn:vao:fixture:koto:physical:bridge:9",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:9:string-groove",
+          "urn:vao:fixture:koto:port:bridge:9:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:10",
+        "id": "urn:vao:fixture:koto:physical:string:10",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:10:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:10",
+        "id": "urn:vao:fixture:koto:physical:bridge:10",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:10:string-groove",
+          "urn:vao:fixture:koto:port:bridge:10:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:11",
+        "id": "urn:vao:fixture:koto:physical:string:11",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:11:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:11",
+        "id": "urn:vao:fixture:koto:physical:bridge:11",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:11:string-groove",
+          "urn:vao:fixture:koto:port:bridge:11:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:12",
+        "id": "urn:vao:fixture:koto:physical:string:12",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:12:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:12",
+        "id": "urn:vao:fixture:koto:physical:bridge:12",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:12:string-groove",
+          "urn:vao:fixture:koto:port:bridge:12:feet"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/string",
+        "entityId": "urn:vao:fixture:koto:string:13",
+        "id": "urn:vao:fixture:koto:physical:string:13",
+        "portIds": [
+          "urn:vao:fixture:koto:port:string:13:at-bridge"
+        ]
+      },
+      {
+        "componentKind": "https://w3id.org/modavis/vao/vocab/component/movable-bridge",
+        "entityId": "urn:vao:fixture:koto:bridge:13",
+        "id": "urn:vao:fixture:koto:physical:bridge:13",
+        "portIds": [
+          "urn:vao:fixture:koto:port:bridge:13:string-groove",
+          "urn:vao:fixture:koto:port:bridge:13:feet"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:1",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:1:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:1:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:1",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:1:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-1"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:2",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:2:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:2:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:2",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:2:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-2"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:3",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:3:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:3:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:3",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:3:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-3"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:4",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:4:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:4:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:4",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:4:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-4"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:5",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:5:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:5:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:5",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:5:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-5"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:6",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:6:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:6:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:6",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:6:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-6"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:7",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:7:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:7:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:7",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:7:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-7"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:8",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:8:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:8:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:8",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:8:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-8"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:9",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:9:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:9:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:9",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:9:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-9"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:10",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:10:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:10:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:10",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:10:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-10"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:11",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:11:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:11:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:11",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:11:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-11"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:12",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:12:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:12:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:12",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:12:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-12"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:string-bridge:13",
+        "sourcePortId": "urn:vao:fixture:koto:port:string:13:at-bridge",
+        "targetPortId": "urn:vao:fixture:koto:port:bridge:13:string-groove"
+      },
+      {
+        "bidirectional": true,
+        "connectionKind": "mechanical-coupling",
+        "id": "urn:vao:fixture:koto:connection:bridge-body:13",
+        "sourcePortId": "urn:vao:fixture:koto:port:bridge:13:feet",
+        "targetPortId": "urn:vao:fixture:koto:port:body:under-bridge-13"
+      }
+    ],
+    "ports": [
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-1",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-2",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-3",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-4",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-5",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-6",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-7",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-8",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-9",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-10",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-11",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-12",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:body",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:body:under-bridge-13",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:1",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:1:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:1",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:1:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:1",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:1:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:2",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:2:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:2",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:2:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:2",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:2:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:3",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:3:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:3",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:3:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:3",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:3:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:4",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:4:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:4",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:4:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:4",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:4:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:5",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:5:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:5",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:5:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:5",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:5:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:6",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:6:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:6",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:6:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:6",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:6:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:7",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:7:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:7",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:7:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:7",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:7:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:8",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:8:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:8",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:8:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:8",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:8:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:9",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:9:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:9",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:9:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:9",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:9:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:10",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:10:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:10",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:10:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:10",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:10:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:11",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:11:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:11",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:11:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:11",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:11:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:12",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:12:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:12",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:12:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:12",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:12:feet",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:13",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:string:13:at-bridge",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:13",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:13:string-groove",
+        "signalKind": "mechanical"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:13",
+        "direction": "bidirectional",
+        "id": "urn:vao:fixture:koto:port:bridge:13:feet",
+        "signalKind": "mechanical"
+      }
+    ],
+    "sensors": [],
+    "stateBindings": [
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:1",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:1",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:1"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:2",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:2",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:2"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:3",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:3",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:3"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:4",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:4",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:4"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:5",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:5",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:5"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:6",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:6",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:6"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:7",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:7",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:7"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:8",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:8",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:8"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:9",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:9",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:9"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:10",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:10",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:10"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:11",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:11",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:11"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:12",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:12",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:12"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:bridge:13",
+        "id": "urn:vao:fixture:koto:state-binding:bridge:13",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:speaking-length:13"
+      },
+      {
+        "componentId": "urn:vao:fixture:koto:physical:string:7",
+        "id": "urn:vao:fixture:koto:state-binding:press:7",
+        "stateRole": "commanded",
+        "stateVariableId": "urn:vao:fixture:koto:state:left-hand-press:7"
+      }
+    ]
+  },
+  "playable": {
+    "loopPointSets": [],
+    "perspectiveGroups": [],
+    "sampleMappings": [],
+    "sampleVariants": [],
+    "signalRegions": [],
+    "tuningMaps": [
+      {
+        "entries": [
+          {
+            "key": 1,
+            "targetFrequencyHz": 293.66
+          },
+          {
+            "key": 2,
+            "targetFrequencyHz": 196.0
+          },
+          {
+            "key": 3,
+            "targetFrequencyHz": 220.0
+          },
+          {
+            "key": 4,
+            "targetFrequencyHz": 233.08
+          },
+          {
+            "key": 5,
+            "targetFrequencyHz": 293.66
+          },
+          {
+            "key": 6,
+            "targetFrequencyHz": 311.13
+          },
+          {
+            "key": 7,
+            "targetFrequencyHz": 392.0
+          },
+          {
+            "key": 8,
+            "targetFrequencyHz": 440.0
+          },
+          {
+            "key": 9,
+            "targetFrequencyHz": 466.16
+          },
+          {
+            "key": 10,
+            "targetFrequencyHz": 587.33
+          },
+          {
+            "key": 11,
+            "targetFrequencyHz": 622.25
+          },
+          {
+            "key": 12,
+            "targetFrequencyHz": 783.99
+          },
+          {
+            "key": 13,
+            "targetFrequencyHz": 880.0
+          }
+        ],
+        "id": "urn:vao:fixture:koto:tuning:hirajoshi",
+        "notes": "key is the string number 1 to 13, not a MIDI pitch: strings 1 and 5 have the same pitch.",
+        "referenceMIDINote": 69,
+        "referencePitchHz": 440,
+        "source": "documented",
+        "status": "asserted",
+        "temperamentLabel": "Hirajōshi, equal temperament, string 1 = D4"
+      },
+      {
+        "entries": [
+          {
+            "key": 1,
+            "targetFrequencyHz": 293.66
+          },
+          {
+            "key": 2,
+            "targetFrequencyHz": 196.0
+          },
+          {
+            "key": 3,
+            "targetFrequencyHz": 207.65
+          },
+          {
+            "key": 4,
+            "targetFrequencyHz": 261.63
+          },
+          {
+            "key": 5,
+            "targetFrequencyHz": 293.66
+          },
+          {
+            "key": 6,
+            "targetFrequencyHz": 311.13
+          },
+          {
+            "key": 7,
+            "targetFrequencyHz": 392.0
+          },
+          {
+            "key": 8,
+            "targetFrequencyHz": 415.3
+          },
+          {
+            "key": 9,
+            "targetFrequencyHz": 523.25
+          },
+          {
+            "key": 10,
+            "targetFrequencyHz": 587.33
+          },
+          {
+            "key": 11,
+            "targetFrequencyHz": 622.25
+          },
+          {
+            "key": 12,
+            "targetFrequencyHz": 783.99
+          },
+          {
+            "key": 13,
+            "targetFrequencyHz": 880.0
+          }
+        ],
+        "id": "urn:vao:fixture:koto:tuning:kumoijoshi",
+        "notes": "key is the string number 1 to 13, not a MIDI pitch: strings 1 and 5 have the same pitch.",
+        "referenceMIDINote": 69,
+        "referencePitchHz": 440,
+        "source": "documented",
+        "status": "asserted",
+        "temperamentLabel": "Kumoijōshi, equal temperament, string 1 = D4"
+      }
+    ]
+  },
+  "primaryEntityId": "urn:vao:fixture:koto:instrument",
+  "profiles": [
+    {
+      "id": "https://w3id.org/modavis/vao/profile/core/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/core-graph",
+        "https://w3id.org/modavis/vao/vocab/capability/fixity"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "id": "https://w3id.org/modavis/vao/profile/dynamic-delivery/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/immutable-release",
+        "https://w3id.org/modavis/vao/vocab/capability/carrier-mapping"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "id": "https://w3id.org/modavis/vao/profile/scientific/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/typed-scientific-provenance"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "id": "https://w3id.org/modavis/vao/profile/physical-instrument/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/physical-system-topology"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "id": "https://w3id.org/modavis/vao/profile/playable/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/interaction",
+        "https://w3id.org/modavis/vao/vocab/capability/stateful-interaction"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "id": "https://w3id.org/modavis/vao/profile/deterministic-runtime/0.6.0",
+      "requiredCapabilities": [
+        "https://w3id.org/modavis/vao/vocab/capability/deterministic-render-trace"
+      ],
+      "version": "0.6.0"
+    }
+  ],
+  "realizations": [
+    {
+      "assetId": "urn:vao:fixture:koto:asset:parameters",
+      "byteSize": 8633,
+      "distributionIds": [],
+      "id": "urn:vao:fixture:koto:realization:parameters",
+      "mediaType": "application/json",
+      "provenanceIds": [
+        "urn:vao:fixture:koto:activity:parameters"
+      ],
+      "qualityTier": "bootstrap",
+      "representationStatus": "https://w3id.org/modavis/vao/vocab/representation-status/authored",
+      "rightsIds": [
+        "urn:vao:fixture:koto:rights:fixture"
+      ],
+      "sha256": "444a9ce727ff83e99e37a9c1e4c285800de4634ef0fb92175041a5348d1ac558",
+      "technicalMetadata": {
+        "kind": "data"
+      },
+      "type": "Realization",
+      "variantSetId": "parameters"
+    },
+    {
+      "assetId": "urn:vao:fixture:koto:asset:body-model-inputs",
+      "byteSize": 8800,
+      "distributionIds": [],
+      "id": "urn:vao:fixture:koto:realization:body-model-inputs",
+      "mediaType": "application/json",
+      "provenanceIds": [
+        "urn:vao:fixture:koto:activity:body-inputs"
+      ],
+      "qualityTier": "bootstrap",
+      "representationStatus": "https://w3id.org/modavis/vao/vocab/representation-status/authored",
+      "rightsIds": [
+        "urn:vao:fixture:koto:rights:fixture"
+      ],
+      "sha256": "d0a5ccf6b82a29280efe8bbee3de66684934c809b8ea0e8223e6426c1250808a",
+      "technicalMetadata": {
+        "kind": "data"
+      },
+      "type": "Realization",
+      "variantSetId": "body-model-inputs"
+    },
+    {
+      "assetId": "urn:vao:fixture:koto:asset:body-resonances",
+      "byteSize": 26169,
+      "distributionIds": [],
+      "id": "urn:vao:fixture:koto:realization:body-resonances",
+      "mediaType": "text/csv",
+      "provenanceIds": [
+        "urn:vao:fixture:koto:activity:body-computation"
+      ],
+      "qualityTier": "bootstrap",
+      "representationStatus": "https://w3id.org/modavis/vao/vocab/representation-status/simulated",
+      "rightsIds": [
+        "urn:vao:fixture:koto:rights:fixture"
+      ],
+      "sha256": "cc667b00585c639102eed98c705b2d5ebb9762ff67e0cd64d4fc676cdb89b313",
+      "technicalMetadata": {
+        "kind": "data"
+      },
+      "type": "Realization",
+      "variantSetId": "body-resonances"
+    }
+  ],
+  "relations": [
+    {
+      "id": "urn:vao:fixture:koto:relation:has-body",
+      "objectId": "urn:vao:fixture:koto:body",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:1",
+      "objectId": "urn:vao:fixture:koto:string:1",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:2",
+      "objectId": "urn:vao:fixture:koto:string:2",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:3",
+      "objectId": "urn:vao:fixture:koto:string:3",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:4",
+      "objectId": "urn:vao:fixture:koto:string:4",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:5",
+      "objectId": "urn:vao:fixture:koto:string:5",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:6",
+      "objectId": "urn:vao:fixture:koto:string:6",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:7",
+      "objectId": "urn:vao:fixture:koto:string:7",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:8",
+      "objectId": "urn:vao:fixture:koto:string:8",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:9",
+      "objectId": "urn:vao:fixture:koto:string:9",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:10",
+      "objectId": "urn:vao:fixture:koto:string:10",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:11",
+      "objectId": "urn:vao:fixture:koto:string:11",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:12",
+      "objectId": "urn:vao:fixture:koto:string:12",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-string:13",
+      "objectId": "urn:vao:fixture:koto:string:13",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:1",
+      "objectId": "urn:vao:fixture:koto:bridge:1",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:2",
+      "objectId": "urn:vao:fixture:koto:bridge:2",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:3",
+      "objectId": "urn:vao:fixture:koto:bridge:3",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:4",
+      "objectId": "urn:vao:fixture:koto:bridge:4",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:5",
+      "objectId": "urn:vao:fixture:koto:bridge:5",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:6",
+      "objectId": "urn:vao:fixture:koto:bridge:6",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:7",
+      "objectId": "urn:vao:fixture:koto:bridge:7",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:8",
+      "objectId": "urn:vao:fixture:koto:bridge:8",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:9",
+      "objectId": "urn:vao:fixture:koto:bridge:9",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:10",
+      "objectId": "urn:vao:fixture:koto:bridge:10",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:11",
+      "objectId": "urn:vao:fixture:koto:bridge:11",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:12",
+      "objectId": "urn:vao:fixture:koto:bridge:12",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:has-bridge:13",
+      "objectId": "urn:vao:fixture:koto:bridge:13",
+      "predicate": "https://w3id.org/modavis/ontology/instrument#hasComponent",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:instrument"
+    },
+    {
+      "id": "urn:vao:fixture:koto:relation:interaction-modulates-instrument",
+      "objectId": "urn:vao:fixture:koto:instrument",
+      "predicate": "https://w3id.org/modavis/vao/ontology#modulates",
+      "status": "asserted",
+      "subjectId": "urn:vao:fixture:koto:interaction"
+    }
+  ],
+  "release": {
+    "contentVersion": "1.0.0",
+    "id": "urn:vao:fixture:koto:release:1",
+    "revision": 1
+  },
+  "repositoryBindings": [],
+  "rights": [
+    {
+      "access": "open",
+      "appliesToIds": [
+        "urn:vao:fixture:koto:object",
+        "urn:vao:fixture:koto:asset:parameters",
+        "urn:vao:fixture:koto:asset:body-resonances",
+        "urn:vao:fixture:koto:asset:body-model-inputs",
+        "urn:vao:fixture:koto:realization:parameters",
+        "urn:vao:fixture:koto:realization:body-resonances",
+        "urn:vao:fixture:koto:realization:body-model-inputs"
+      ],
+      "attribution": "dawars/koto project",
+      "id": "urn:vao:fixture:koto:rights:fixture",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "statement": {
+        "en": "Creative Commons Attribution 4.0 International. Values from the cited publications are facts and are not relicensed."
+      }
+    }
+  ],
+  "runtime": {
+    "conformanceTraces": [
+      {
+        "digest": {
+          "algorithm": "sha256",
+          "value": "1cb4e8f6caed9b4feb7f57921481c118d8029e84a92df4112ef24eff08c0fb0b"
+        },
+        "expected": {
+          "emittedEvents": [],
+          "renderBindingIds": [],
+          "state": {
+            "urn:vao:fixture:koto:state:left-hand-press:7": 2,
+            "urn:vao:fixture:koto:state:speaking-length:1": 0.6371,
+            "urn:vao:fixture:koto:state:speaking-length:10": 0.3185,
+            "urn:vao:fixture:koto:state:speaking-length:11": 0.3007,
+            "urn:vao:fixture:koto:state:speaking-length:12": 0.2386,
+            "urn:vao:fixture:koto:state:speaking-length:13": 0.2126,
+            "urn:vao:fixture:koto:state:speaking-length:2": 0.9545,
+            "urn:vao:fixture:koto:state:speaking-length:3": 0.901,
+            "urn:vao:fixture:koto:state:speaking-length:4": 0.7151,
+            "urn:vao:fixture:koto:state:speaking-length:5": 0.6371,
+            "urn:vao:fixture:koto:state:speaking-length:6": 0.6013,
+            "urn:vao:fixture:koto:state:speaking-length:7": 0.4773,
+            "urn:vao:fixture:koto:state:speaking-length:8": 0.4505,
+            "urn:vao:fixture:koto:state:speaking-length:9": 0.3575
+          }
+        },
+        "id": "urn:vao:fixture:koto:trace:retune-and-press",
+        "initialState": {},
+        "inputEvents": [
+          {
+            "eventTypeId": "urn:vao:fixture:koto:event:set-kumoijoshi",
+            "priority": 0,
+            "sequence": 0,
+            "timestamp": 0
+          },
+          {
+            "controlId": "urn:vao:fixture:koto:control:left-hand:7",
+            "eventTypeId": "urn:vao:fixture:koto:event:press",
+            "priority": 0,
+            "sequence": 1,
+            "timestamp": 1
+          }
+        ]
+      },
+      {
+        "digest": {
+          "algorithm": "sha256",
+          "value": "2b61a298912c0db2ece0eb9bcd5e3c3bee66242bf95b23969b4a79e9156b927f"
+        },
+        "expected": {
+          "emittedEvents": [],
+          "renderBindingIds": [],
+          "state": {
+            "urn:vao:fixture:koto:state:left-hand-press:7": 0,
+            "urn:vao:fixture:koto:state:speaking-length:1": 0.6371,
+            "urn:vao:fixture:koto:state:speaking-length:10": 0.3185,
+            "urn:vao:fixture:koto:state:speaking-length:11": 0.3007,
+            "urn:vao:fixture:koto:state:speaking-length:12": 0.2386,
+            "urn:vao:fixture:koto:state:speaking-length:13": 0.2126,
+            "urn:vao:fixture:koto:state:speaking-length:2": 0.9545,
+            "urn:vao:fixture:koto:state:speaking-length:3": 0.8504,
+            "urn:vao:fixture:koto:state:speaking-length:4": 0.8027,
+            "urn:vao:fixture:koto:state:speaking-length:5": 0.6371,
+            "urn:vao:fixture:koto:state:speaking-length:6": 0.6013,
+            "urn:vao:fixture:koto:state:speaking-length:7": 0.4773,
+            "urn:vao:fixture:koto:state:speaking-length:8": 0.4252,
+            "urn:vao:fixture:koto:state:speaking-length:9": 0.4013
+          }
+        },
+        "id": "urn:vao:fixture:koto:trace:retune-press-release-and-back",
+        "initialState": {},
+        "inputEvents": [
+          {
+            "eventTypeId": "urn:vao:fixture:koto:event:set-kumoijoshi",
+            "priority": 0,
+            "sequence": 0,
+            "timestamp": 0
+          },
+          {
+            "controlId": "urn:vao:fixture:koto:control:left-hand:7",
+            "eventTypeId": "urn:vao:fixture:koto:event:press",
+            "priority": 0,
+            "sequence": 1,
+            "timestamp": 1
+          },
+          {
+            "controlId": "urn:vao:fixture:koto:control:left-hand:7",
+            "eventTypeId": "urn:vao:fixture:koto:event:release",
+            "priority": 0,
+            "sequence": 2,
+            "timestamp": 2
+          },
+          {
+            "eventTypeId": "urn:vao:fixture:koto:event:set-hirajoshi",
+            "priority": 0,
+            "sequence": 3,
+            "timestamp": 3
+          }
+        ]
+      }
+    ],
+    "executionSemantics": {
+      "actionExecution": "execution-group-then-array-order",
+      "lateEventPolicy": "reject",
+      "maximumMicrosteps": 10000,
+      "maximumVoices": 1024,
+      "reentrancyPolicy": "queue",
+      "runToCompletion": true,
+      "simultaneousEventOrder": "priority-then-event-id",
+      "timeResolution": {
+        "unit": "http://qudt.org/vocab/unit/MilliSEC",
+        "value": 1
+      },
+      "timestampOrder": "ascending",
+      "transitionEvaluation": "snapshot",
+      "voiceAllocation": "lowest-free-then-oldest"
+    },
+    "randomSources": [],
+    "renderers": []
+  },
+  "scientific": {
+    "activities": [
+      {
+        "activityKind": "authoring",
+        "agentIds": [
+          "urn:vao:fixture:koto:agent:koto-project"
+        ],
+        "endedAt": "2026-12-19T16:50:50Z",
+        "id": "urn:vao:fixture:koto:activity:body-inputs",
+        "inputIds": [],
+        "notes": "Inputs of the body computation, written from the defaults of the solver.",
+        "outputIds": [
+          "urn:vao:fixture:koto:realization:body-model-inputs"
+        ],
+        "protocolId": "urn:vao:fixture:koto:protocol:authoring",
+        "startedAt": "2026-12-19T16:50:49Z"
+      },
+      {
+        "activityKind": "simulation",
+        "agentIds": [
+          "urn:vao:fixture:koto:agent:koto-project"
+        ],
+        "endedAt": "2026-12-19T16:53:22Z",
+        "id": "urn:vao:fixture:koto:activity:body-computation",
+        "inputIds": [
+          "urn:vao:fixture:koto:realization:body-model-inputs"
+        ],
+        "outputIds": [
+          "urn:vao:fixture:koto:realization:body-resonances",
+          "urn:vao:fixture:koto:observation:lowest-air-resonance",
+          "urn:vao:fixture:koto:observation:lowest-bending-resonance"
+        ],
+        "protocolId": "urn:vao:fixture:koto:protocol:body-computation",
+        "softwareEnvironmentId": "urn:vao:fixture:koto:software:body-model",
+        "startedAt": "2026-12-19T16:50:51Z"
+      },
+      {
+        "activityKind": "authoring",
+        "agentIds": [
+          "urn:vao:fixture:koto:agent:koto-project"
+        ],
+        "endedAt": "2026-12-19T16:53:32Z",
+        "id": "urn:vao:fixture:koto:activity:parameters",
+        "inputIds": [],
+        "notes": "Parameters collected from the model; the status and source of each value are in the file.",
+        "outputIds": [
+          "urn:vao:fixture:koto:realization:parameters"
+        ],
+        "protocolId": "urn:vao:fixture:koto:protocol:authoring",
+        "startedAt": "2026-12-19T16:53:22Z"
+      }
+    ],
+    "agents": [
+      {
+        "agentKind": "organization",
+        "id": "urn:vao:fixture:koto:agent:koto-project",
+        "labels": {
+          "en": "dawars/koto project"
+        }
+      }
+    ],
+    "analyses": [],
+    "calibrations": [],
+    "claims": [],
+    "consents": [],
+    "observations": [
+      {
+        "activityId": "urn:vao:fixture:koto:activity:body-computation",
+        "featureOfInterestId": "urn:vao:fixture:koto:body",
+        "id": "urn:vao:fixture:koto:observation:lowest-air-resonance",
+        "observedProperty": "http://qudt.org/vocab/quantitykind/Frequency",
+        "processedResultRealizationId": "urn:vao:fixture:koto:realization:body-resonances",
+        "protocolId": "urn:vao:fixture:koto:protocol:body-computation",
+        "qualityFlags": [
+          "simulated",
+          "two inputs (air length outside the soundholes, weight at the ends) were set by hand to approach the published 85 Hz and 100 Hz"
+        ],
+        "result": {
+          "quantityKind": "http://qudt.org/vocab/quantitykind/Frequency",
+          "unit": "http://qudt.org/vocab/unit/HZ",
+          "value": 81.5
+        },
+        "resultTime": "2026-12-19T16:53:22Z",
+        "status": "asserted"
+      },
+      {
+        "activityId": "urn:vao:fixture:koto:activity:body-computation",
+        "featureOfInterestId": "urn:vao:fixture:koto:body",
+        "id": "urn:vao:fixture:koto:observation:lowest-bending-resonance",
+        "observedProperty": "http://qudt.org/vocab/quantitykind/Frequency",
+        "processedResultRealizationId": "urn:vao:fixture:koto:realization:body-resonances",
+        "protocolId": "urn:vao:fixture:koto:protocol:body-computation",
+        "qualityFlags": [
+          "simulated",
+          "two inputs (air length outside the soundholes, weight at the ends) were set by hand to approach the published 85 Hz and 100 Hz"
+        ],
+        "result": {
+          "quantityKind": "http://qudt.org/vocab/quantitykind/Frequency",
+          "unit": "http://qudt.org/vocab/unit/HZ",
+          "value": 100.2
+        },
+        "resultTime": "2026-12-19T16:53:22Z",
+        "status": "asserted"
+      }
+    ],
+    "protocols": [
+      {
+        "id": "urn:vao:fixture:koto:protocol:body-computation",
+        "labels": {
+          "en": "Finite-element computation of the koto body"
+        },
+        "procedure": "Orthotropic paulownia solid with shell, back, braces and end blocks, coupled to the air inside and two soundholes; quadratic elements; 691 resonances below 5000 Hz. Radiation loss from a boundary-element model above a floor. Strings and movable bridges are not part of this computation. Compared with published koto measurements, a resonance at 132 Hz has no counterpart.",
+        "version": "1"
+      },
+      {
+        "id": "urn:vao:fixture:koto:protocol:authoring",
+        "labels": {
+          "en": "Collection of model parameters"
+        },
+        "procedure": "Copy each value from the model, label it published, computed, fitted or assumed, and cite the source of published values.",
+        "version": "1"
+      }
+    ],
+    "reviews": [],
+    "softwareEnvironments": [
+      {
+        "dependencies": [
+          {
+            "dependencyRole": "source",
+            "identity": {
+              "algorithm": "sha256",
+              "value": "8e79358be407f2ae29892447628045dde8890ccba9a129870e9f7ddaa0edcd58"
+            },
+            "identityDescription": "SHA-256 of body_fem/radiate.py in the public koto repository.",
+            "identityScope": "source-file",
+            "name": "body_fem/radiate.py",
+            "sourceCodeIRI": "https://github.com/dawars/koto"
+          },
+          {
+            "dependencyRole": "source",
+            "identity": {
+              "algorithm": "sha256",
+              "value": "bcbb65f4a37f1a58ed7c0d37d82f107652f506d4782919d8ae8bc4355c95fc48"
+            },
+            "identityDescription": "SHA-256 of body_fem/radiate_mps.py in the public koto repository.",
+            "identityScope": "source-file",
+            "name": "body_fem/radiate_mps.py",
+            "sourceCodeIRI": "https://github.com/dawars/koto"
+          }
+        ],
+        "id": "urn:vao:fixture:koto:software:body-model",
+        "identity": {
+          "algorithm": "sha256",
+          "value": "b992776dc9841cb740e71bcc8221fd9b906e8af37ac39aff724edd2c44a5461f"
+        },
+        "identityDescription": "SHA-256 of body_fem/koto_fem.py, the finite-element solver. No environment lock exists, so the result is not claimed to be reproducible.",
+        "identityScope": "source-file",
+        "name": "dawars/koto body_fem",
+        "runtimeDescription": "CPython 3.12.16, NumPy 2.5.5, SciPy 1.18.1, scikit-fem 12.0.2, PyTorch 2.15.0 with the Metal back end, macOS on Apple silicon.",
+        "sourceCodeIRI": "https://github.com/dawars/koto",
+        "version": "2026-12-19"
+      }
+    ]
+  },
+  "title": {
+    "en": "Simulated 13-string koto"
+  },
+  "type": "VirtualAcousticObject"
+}

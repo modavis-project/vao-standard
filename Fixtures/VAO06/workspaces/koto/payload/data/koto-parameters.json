@@ -1,0 +1,327 @@
+{
+  "title": "Simulated koto: parameters of the strings, bridges and tunings",
+  "statusTerms": {
+    "published": "read from the cited source, not measured again",
+    "computed": "follows from other values by the stated formula or by the finite-element model",
+    "fitted": "adjusted until simulated notes resembled four recordings, which are not included; several fitted values trade off, so each single value is uncertain",
+    "assumed": "chosen without a source"
+  },
+  "sources": {
+    "ando-poster": {
+      "citation": "Y. Ando (1986), drawing reproduced in K. Coaldrake (2012), COMSOL Conference poster",
+      "url": "https://www.comsol.com/paper/download/159347/coaldrake_poster.pdf"
+    },
+    "chinen-2011": {
+      "citation": "Chinen et al. (2011), Journal of Textile Engineering 57(3), 69-74",
+      "url": "https://www.jstage.jst.go.jp/article/jte/57/3/57_3_69/_article/-char/ja"
+    },
+    "coaldrake-2019": {
+      "citation": "K. Coaldrake (2019), Measurement and modelling of the Japanese koto, ICA 2019, Aachen",
+      "url": "https://www.pub.dega-akustik.de/ICA2019/data/articles/001444.pdf"
+    },
+    "kita-seo-2026": {
+      "citation": "Kita and Seo (2026), Acoustical Science and Technology 47(5), 484-487",
+      "url": "https://www.jstage.jst.go.jp/article/ast/47/5/47_e26.32/_article"
+    },
+    "koto-score-page": {
+      "citation": "Koto score page (hobby site) with a table of tunings",
+      "url": "https://www.asahi-net.or.jp/~HB9T-KTD/music/Japan/Instrument/koto_score.html"
+    },
+    "minato-2005": {
+      "citation": "Minato, Ito and Sugawara (2005), Journal of the Society of Materials Science, Japan 54(4), 361-364",
+      "url": "https://www.jstage.jst.go.jp/article/jsms/54/4/54_4_361/_article/-char/ja"
+    },
+    "shimizu-2012": {
+      "citation": "Shimizu, Tokumaru and Kaneko (2012), Journal of Silk Science and Technology of Japan 20, 47-52",
+      "url": "https://www.jstage.jst.go.jp/article/silk/20/0/20_47/_article/-char/ja"
+    },
+    "yoshikawa-2008": {
+      "citation": "Yoshikawa, Shinoduka and Senda (2008), Acoustical Science and Technology 29(1), 41-50",
+      "url": "https://www.jstage.jst.go.jp/article/ast/29/1/29_1_41/_article"
+    }
+  },
+  "parameters": [
+    {
+      "id": "string-count",
+      "label": "Number of strings",
+      "value": 13,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "published",
+      "source": "kita-seo-2026"
+    },
+    {
+      "id": "string-tension",
+      "label": "Tension of every string",
+      "value": 147,
+      "unit": "http://qudt.org/vocab/unit/N",
+      "status": "published",
+      "source": "chinen-2011"
+    },
+    {
+      "id": "string-linear-density",
+      "label": "Mass per length of a monofilament polyester string",
+      "value": 0.00105,
+      "unit": "http://qudt.org/vocab/unit/KiloGM-PER-M",
+      "status": "published",
+      "source": "chinen-2011"
+    },
+    {
+      "id": "string-diameter",
+      "label": "Diameter of the string",
+      "value": 0.0011,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed"
+    },
+    {
+      "id": "string-modulus",
+      "label": "Young's modulus of the string",
+      "value": 10000000000,
+      "unit": "http://qudt.org/vocab/unit/PA",
+      "status": "assumed",
+      "note": "Not fitted; the resulting sharpness of high partials agrees within a few cents with one recorded koto."
+    },
+    {
+      "id": "string-length-total",
+      "label": "String length between the two fixed bridges",
+      "value": 1.65,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed"
+    },
+    {
+      "id": "string-spacing",
+      "label": "Distance between neighbouring strings",
+      "value": 0.0175,
+      "unit": "http://qudt.org/vocab/unit/M",
+      "status": "assumed"
+    },
+    {
+      "id": "pluck-force",
+      "label": "Force of the plectrum at release",
+      "value": 5.9,
+      "unit": "http://qudt.org/vocab/unit/N",
+      "status": "published",
+      "source": "shimizu-2012"
+    },
+    {
+      "id": "string-bending-loss",
+      "label": "Loss tangent of the string in bending",
+      "value": 0.00767,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "fitted"
+    },
+    {
+      "id": "string-steady-loss",
+      "label": "Loss factor of the string that does not depend on frequency",
+      "value": 0.000251,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "fitted"
+    },
+    {
+      "id": "body-joint-loss",
+      "label": "Loss factor added to every body resonance for joints and supports",
+      "value": 0.0297,
+      "unit": "http://qudt.org/vocab/unit/UNITLESS",
+      "status": "fitted"
+    },
+    {
+      "id": "bridge-foot-stiffness",
+      "label": "Stiffness of the wood under one foot of a movable bridge",
+      "value": 10500000,
+      "unit": "http://qudt.org/vocab/unit/N-PER-M",
+      "status": "fitted",
+      "note": "Two to four times the value computed from the wood, 2.4e6 to 5e6 N/m; the fit may compensate for another error."
+    }
+  ],
+  "strings": [
+    {
+      "number": 1,
+      "name": "一"
+    },
+    {
+      "number": 2,
+      "name": "二"
+    },
+    {
+      "number": 3,
+      "name": "三"
+    },
+    {
+      "number": 4,
+      "name": "四"
+    },
+    {
+      "number": 5,
+      "name": "五"
+    },
+    {
+      "number": 6,
+      "name": "六"
+    },
+    {
+      "number": 7,
+      "name": "七"
+    },
+    {
+      "number": 8,
+      "name": "八"
+    },
+    {
+      "number": 9,
+      "name": "九"
+    },
+    {
+      "number": 10,
+      "name": "十"
+    },
+    {
+      "number": 11,
+      "name": "斗"
+    },
+    {
+      "number": 12,
+      "name": "為"
+    },
+    {
+      "number": 13,
+      "name": "巾"
+    }
+  ],
+  "tunings": {
+    "hirajoshi": {
+      "label": "Hirajōshi",
+      "semitonesFromString1": {
+        "value": [
+          0,
+          -7,
+          -5,
+          -4,
+          0,
+          1,
+          5,
+          7,
+          8,
+          12,
+          13,
+          17,
+          19
+        ],
+        "status": "published",
+        "source": "koto-score-page"
+      },
+      "referencePitch": {
+        "string": 1,
+        "note": "D4",
+        "frequencyHz": 293.66,
+        "status": "assumed"
+      },
+      "frequencyHz": {
+        "value": [
+          293.66,
+          196.0,
+          220.0,
+          233.08,
+          293.66,
+          311.13,
+          392.0,
+          440.0,
+          466.16,
+          587.33,
+          622.25,
+          783.99,
+          880.0
+        ],
+        "status": "computed",
+        "formula": "equal temperament, A4 = 440 Hz"
+      },
+      "speakingLengthM": {
+        "value": [
+          0.6371,
+          0.9545,
+          0.8504,
+          0.8027,
+          0.6371,
+          0.6013,
+          0.4773,
+          0.4252,
+          0.4013,
+          0.3185,
+          0.3007,
+          0.2386,
+          0.2126
+        ],
+        "status": "computed",
+        "formula": "sqrt(tension / linear density) / (2 * frequency); stiffness ignored"
+      }
+    },
+    "kumoijoshi": {
+      "label": "Kumoijōshi",
+      "semitonesFromString1": {
+        "value": [
+          0,
+          -7,
+          -6,
+          -2,
+          0,
+          1,
+          5,
+          6,
+          10,
+          12,
+          13,
+          17,
+          19
+        ],
+        "status": "published",
+        "source": "koto-score-page"
+      },
+      "referencePitch": {
+        "string": 1,
+        "note": "D4",
+        "frequencyHz": 293.66,
+        "status": "assumed"
+      },
+      "frequencyHz": {
+        "value": [
+          293.66,
+          196.0,
+          207.65,
+          261.63,
+          293.66,
+          311.13,
+          392.0,
+          415.3,
+          523.25,
+          587.33,
+          622.25,
+          783.99,
+          880.0
+        ],
+        "status": "computed",
+        "formula": "equal temperament, A4 = 440 Hz"
+      },
+      "speakingLengthM": {
+        "value": [
+          0.6371,
+          0.9545,
+          0.901,
+          0.7151,
+          0.6371,
+          0.6013,
+          0.4773,
+          0.4505,
+          0.3575,
+          0.3185,
+          0.3007,
+          0.2386,
+          0.2126
+        ],
+        "status": "computed",
+        "formula": "sqrt(tension / linear density) / (2 * frequency); stiffness ignored"
+      }
+    }
+  },
+  "leftHand": {
+    "note": "The player presses the string on the far side of the movable bridge, which raises the pitch. The model changes the speed of waves on the string by the stated number of semitones; force and depth of the press are not modelled.",
+    "status": "assumed"
+  }
+}
